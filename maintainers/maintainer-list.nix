@@ -3568,6 +3568,11 @@
     githubId = 5700358;
     name = "Thomas Blank";
   };
+  BlazingTwist = {
+    name = "Blazing Twist";
+    github = "BlazingTwist";
+    githubId = 39350649;
+  };
   bleetube = {
     email = "git@blee.tube";
     matrix = "@blee:satstack.cloud";
